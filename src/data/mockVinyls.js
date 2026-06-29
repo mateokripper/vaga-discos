@@ -1,0 +1,32 @@
+export const mockVinyls = [
+  {
+    id: 1,
+    artist: "Basic Channel",
+    title: "Phylyps Trak",
+    label: "Basic Channel",
+    genre: "Dub Techno",
+    price: 42000,
+    condition: "VG+",
+    image: "https://placehold.co/500x500?text=VAGA+DISCOS",
+  },
+  {
+    id: 2,
+    artist: "Drexciya",
+    title: "Journey of the Deep Sea Dweller",
+    label: "Clone",
+    genre: "Electro",
+    price: 52000,
+    condition: "NM",
+    image: "https://placehold.co/500x500?text=VAGA+DISCOS",
+  },
+  {
+    id: 3,
+    artist: "Moodymann",
+    title: "Silentintroduction",
+    label: "Planet E",
+    genre: "House",
+    price: 48000,
+    condition: "VG",
+    image: "https://placehold.co/500x500?text=VAGA+DISCOS",
+  },
+];
